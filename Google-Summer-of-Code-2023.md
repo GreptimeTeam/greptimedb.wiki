@@ -1,17 +1,3 @@
-### Implement CPU shares control for compute-intensive tasks
-  - Mentor name: Ruihang Xia
-  - Mentor email: ruihang@greptime.com
-  - Project type: 350 hours project
-  - Difficulty: advance
-  - Skill needed:
-    - Rust
-  - Description of project:
-    - This project is about providing a task runtime that are able to control CPU shares available to each task based on the upper-level context, like task group or task id. This is a fundamental building block for GreptimeDB to implement multi-tenants resource control mechanism.
-  - Steps to evaluate an applicant for the project: TBD
-  - What the first 2 weeks of work would look like during the internship:
-    - Get familiar with GreptimeDB's query engine and tenant system
-    - Understand how a runtime works and begin to think about how it would be implemented.
-
 ### Make resource management system dynamic configurable
   - Mentor name: Ruihang Xia
   - Mentor email: ruihang@greptime.com
@@ -28,8 +14,8 @@
     - Get familiar with GreptimeDB's public admin APIs
 
 ### Support compound dictionary array for query engine
-  - Mentor name: Lei Huang
-  - Mentor email: lhuang@greptime.com
+  - Mentor name: Ruihang Xia
+  - Mentor email: ruihang@greptime.com
   - Project type: 350 hours project
   - Difficulty: intermediate
   - Skill needed:
