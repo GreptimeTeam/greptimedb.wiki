@@ -1,1 +1,1 @@
-Welcome to the GreptimeDB wiki!
+Welcome to the GreptimeDB wiki. Official documentation is available at https://docs.greptime.com/.
